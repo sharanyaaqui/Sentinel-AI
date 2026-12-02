@@ -23,7 +23,6 @@ st.set_page_config(
 
 @st.cache_resource
 def load_models():
-
     lr_model = joblib.load(
         "models/logistic_regression_model.pkl"
     )
@@ -34,8 +33,8 @@ def load_models():
 
     bert_classifier = pipeline(
         "text-classification",
-        model="models/distilbert_disaster_classifier",
-        tokenizer="models/distilbert_disaster_classifier",
+        model="sharanyaaaa/sentinel-ai-distilbert",
+        tokenizer="sharanyaaaa/sentinel-ai-distilbert",
         device=-1
     )
 
@@ -90,7 +89,7 @@ comparison = load_comparison()
 
 st.dataframe(
     comparison.round(4),
-    use_container_width=True,
+    width="stretch",
     hide_index=True
 )
 
