@@ -1,3 +1,4 @@
+
 \# SENTINEL AI
 
 \### AI-Based Emergency Message Classification System
@@ -205,4 +206,6 @@ This project is planned for further development into a major project by April 20
 \---
 
 
+
+# Sentinel-AI
 
