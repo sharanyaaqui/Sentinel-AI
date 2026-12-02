@@ -8,3 +8,10 @@ outputs/
 *.csv
 .env
 .DS_Store
+!models/
+models/distilbert_disaster_classifier/
+!models/logistic_regression_model.pkl
+!models/tfidf_vectorizer.pkl
+
+!outputs/
+!outputs/model_comparison.csv
